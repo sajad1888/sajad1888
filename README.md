@@ -32,7 +32,4 @@
   <a href="https://github.com/sajad1888">
     <img src="https://img.shields.io/badge/github-sajad1888-888888?style=flat&logo=github" />
   </a>
-  <a href="https://t.me/Ssh1385h/">
-    <img src="https://img.shields.io/badge/Telegram-@Ssh1385h-blue?style=flat&logo=telegram" />
-  </a>
 </p>
